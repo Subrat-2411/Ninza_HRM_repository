@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-25T14:52:28 IST" name="BatchSuite" finished-at="2025-11-25T14:53:18 IST" duration-ms="49653">
+    <groups>
+    </groups>
+    <test started-at="2025-11-25T14:52:28 IST" name="Test" finished-at="2025-11-25T14:53:18 IST" duration-ms="49653">
+      <class name="com.crm.ninza_hrm.scenario2Test.VerifyProjectInFrontEndTest">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:com.crm.ninza_hrm.scenario2Test.VerifyProjectInFrontEndTest@4c309d4d]" started-at="2025-11-25T14:52:55 IST" name="openBrowser" finished-at="2025-11-25T14:52:58 IST" duration-ms="2965" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="login()[pri:0, instance:com.crm.ninza_hrm.scenario2Test.VerifyProjectInFrontEndTest@4c309d4d]" started-at="2025-11-25T14:52:58 IST" name="login" finished-at="2025-11-25T14:52:58 IST" duration-ms="309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="verifyProjectInFrontEndTest()[pri:0, instance:com.crm.ninza_hrm.scenario2Test.VerifyProjectInFrontEndTest@4c309d4d]" started-at="2025-11-25T14:52:58 IST" name="verifyProjectInFrontEndTest" finished-at="2025-11-25T14:53:09 IST" duration-ms="11475" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProjectInFrontEndTest -->
+        <test-method is-config="true" signature="logoutAndCloseBrowser()[pri:0, instance:com.crm.ninza_hrm.scenario2Test.VerifyProjectInFrontEndTest@4c309d4d]" started-at="2025-11-25T14:53:10 IST" name="logoutAndCloseBrowser" finished-at="2025-11-25T14:53:11 IST" duration-ms="1366" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutAndCloseBrowser -->
+      </class> <!-- com.crm.ninza_hrm.scenario2Test.VerifyProjectInFrontEndTest -->
+      <class name="com.crm.ninza_hrm.scenario2Test.AddProjectInBackEndTest">
+        <test-method signature="addProjectInBackendTest()[pri:0, instance:com.crm.ninza_hrm.scenario2Test.AddProjectInBackEndTest@ed7f8b4]" started-at="2025-11-25T14:52:39 IST" name="addProjectInBackendTest" finished-at="2025-11-25T14:52:55 IST" duration-ms="15372" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProjectInBackendTest -->
+      </class> <!-- com.crm.ninza_hrm.scenario2Test.AddProjectInBackEndTest -->
+      <class name="com.crm.ninza_hrm.scenario1Test.GetAProjectTest">
+        <test-method is-config="true" signature="configBS()[pri:0, instance:com.crm.ninza_hrm.scenario1Test.GetAProjectTest@3af9c5b7]" started-at="2025-11-25T14:52:12 IST" name="configBS" finished-at="2025-11-25T14:52:13 IST" duration-ms="480" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBS -->
+        <test-method signature="getAProject()[pri:0, instance:com.crm.ninza_hrm.scenario1Test.GetAProjectTest@3af9c5b7]" started-at="2025-11-25T14:52:38 IST" name="getAProject" finished-at="2025-11-25T14:52:39 IST" duration-ms="1523" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAProject -->
+        <test-method is-config="true" signature="configAS()[pri:0, instance:com.crm.ninza_hrm.scenario1Test.GetAProjectTest@3af9c5b7]" started-at="2025-11-25T14:53:18 IST" name="configAS" finished-at="2025-11-25T14:53:18 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAS -->
+      </class> <!-- com.crm.ninza_hrm.scenario1Test.GetAProjectTest -->
+      <class name="com.crm.ninza_hrm.scenario1Test.AddProjectTest">
+        <test-method is-config="true" signature="getdataBaseConnection()[pri:0, instance:com.crm.ninza_hrm.scenario1Test.AddProjectTest@757277dc]" started-at="2025-11-25T14:52:13 IST" name="getdataBaseConnection" finished-at="2025-11-25T14:52:28 IST" duration-ms="15377" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getdataBaseConnection -->
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:com.crm.ninza_hrm.scenario1Test.AddProjectTest@757277dc]" started-at="2025-11-25T14:52:28 IST" name="openBrowser" finished-at="2025-11-25T14:52:32 IST" duration-ms="3478" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="login()[pri:0, instance:com.crm.ninza_hrm.scenario1Test.AddProjectTest@757277dc]" started-at="2025-11-25T14:52:32 IST" name="login" finished-at="2025-11-25T14:52:32 IST" duration-ms="567" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="addProjectTest()[pri:0, instance:com.crm.ninza_hrm.scenario1Test.AddProjectTest@757277dc]" started-at="2025-11-25T14:52:32 IST" name="addProjectTest" finished-at="2025-11-25T14:52:36 IST" duration-ms="4334" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProjectTest -->
+        <test-method is-config="true" signature="logoutAndCloseBrowser()[pri:0, instance:com.crm.ninza_hrm.scenario1Test.AddProjectTest@757277dc]" started-at="2025-11-25T14:52:37 IST" name="logoutAndCloseBrowser" finished-at="2025-11-25T14:52:38 IST" duration-ms="1310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutAndCloseBrowser -->
+        <test-method is-config="true" signature="closeDBConnection()[pri:0, instance:com.crm.ninza_hrm.scenario1Test.AddProjectTest@757277dc]" started-at="2025-11-25T14:53:18 IST" name="closeDBConnection" finished-at="2025-11-25T14:53:18 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDBConnection -->
+      </class> <!-- com.crm.ninza_hrm.scenario1Test.AddProjectTest -->
+      <class name="com.crm.ninza_hrm.scenario3Test.DeleteProjectInFrontendTest">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:com.crm.ninza_hrm.scenario3Test.DeleteProjectInFrontendTest@37883b97]" started-at="2025-11-25T14:53:11 IST" name="openBrowser" finished-at="2025-11-25T14:53:14 IST" duration-ms="2469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="login()[pri:0, instance:com.crm.ninza_hrm.scenario3Test.DeleteProjectInFrontendTest@37883b97]" started-at="2025-11-25T14:53:14 IST" name="login" finished-at="2025-11-25T14:53:14 IST" duration-ms="434" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="deleteProjectTest()[pri:0, instance:com.crm.ninza_hrm.scenario3Test.DeleteProjectInFrontendTest@37883b97]" started-at="2025-11-25T14:53:14 IST" name="deleteProjectTest" finished-at="2025-11-25T14:53:16 IST" duration-ms="2158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteProjectTest -->
+        <test-method is-config="true" signature="logoutAndCloseBrowser()[pri:0, instance:com.crm.ninza_hrm.scenario3Test.DeleteProjectInFrontendTest@37883b97]" started-at="2025-11-25T14:53:16 IST" name="logoutAndCloseBrowser" finished-at="2025-11-25T14:53:18 IST" duration-ms="1472" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutAndCloseBrowser -->
+      </class> <!-- com.crm.ninza_hrm.scenario3Test.DeleteProjectInFrontendTest -->
+      <class name="com.crm.ninza_hrm.scenario3Test.AddProjectInDatabaseTest">
+        <test-method signature="addProjectInDataBaseTest()[pri:0, instance:com.crm.ninza_hrm.scenario3Test.AddProjectInDatabaseTest@38102d01]" started-at="2025-11-25T14:53:11 IST" name="addProjectInDataBaseTest" finished-at="2025-11-25T14:53:11 IST" duration-ms="293" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProjectInDataBaseTest -->
+      </class> <!-- com.crm.ninza_hrm.scenario3Test.AddProjectInDatabaseTest -->
+    </test> <!-- Test -->
+  </suite> <!-- BatchSuite -->
+</testng-results>
